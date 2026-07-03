@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/jpeg" href="assets/developer_avatar.jpg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Optimizations -->
+  <title>Renuka Vennapureddy | Computer Science Student &amp; Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Renuka Vennapureddy, a Computer Science student, Frontend Developer, Java Programmer, and Problem Solver from Hyderabad, India." />
+  <meta name="keywords" content="Renuka Vennapureddy, Portfolio, Computer Science, Frontend Developer, Java Developer, DRDL Intern, React Developer, Hyderabad, TKR College" />
+  <meta name="author" content="Renuka Vennapureddy" />
+  
+  <!-- Open Graph for Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Renuka Vennapureddy | Computer Science &amp; Frontend Developer Portfolio" />
+  <meta property="og:description" content="Explore projects, skills, certifications, and experience of Renuka Vennapureddy. Open for Software Development internships." />
+  <meta property="og:site_name" content="Renuka Vennapureddy Portfolio" />
+  <meta property="og:image" content="assets/developer_avatar.jpg" />
+  
+  <!-- Twitter/X Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Renuka Vennapureddy Portfolio" />
+  <meta name="twitter:description" content="Personal Developer portfolio showcasing web accomplishments and Machine Learning research." />
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Font Awesome Icons Free CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="crossorigin" referrerpolicy="no-referrer" />
+  
+  <!-- EmailJS Browser SDK (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-spinner"></div>
+    <h1 class="preloader-name">Renuka Vennapureddy</h1>
+    <p class="preloader-sub">Junior Developer Portfolio</p>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Custom follower cursor (Desktop only) -->
+  <div class="cursor-follower" id="cursor-follower"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- Navbar and Header -->
+  <header id="header">
+    <div class="max-width-container nav-container">
+      <a href="#home" class="logo">RV.</a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="controls">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme Mode">
+          <i class="fa-solid fa-sun animate-pulse"></i>
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Open Navigation Mobile drawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="dot-grid">
+    <!-- Glowing background blobs -->
+    <div class="glowing-blob float-slow" style="top: 15%; left: 10%; width: 350px; height: 350px; background: rgba(124, 58, 237, 0.15);"></div>
+    <div class="glowing-blob float-medium" style="bottom: 15%; right: 10%; width: 400px; height: 400px; background: rgba(59, 130, 246, 0.15);"></div>
+    <div class="glowing-blob pulse-slow" style="top: 45%; left: 60%; width: 300px; height: 300px; background: rgba(6, 182, 212, 0.15);"></div>
+
+    <div class="max-width-container hero-grid">
+      <!-- Left side bio content -->
+      <div class="hero-content">
+        <div class="subtitle-badge">
+          <span><i class="fa-solid fa-sparkles"></i> Open for Internships</span>
+        </div>
+        <p class="hero-intro">Hello, I'm</p>
+        <h1 class="hero-name gradient-text">Renuka Vennapureddy</h1>
+        
+        <!-- Typing role elements -->
+        <div class="hero-roles">
+          <span>I am a&nbsp;</span>
+          <span class="typing-text" id="typing-text"></span>
+          <span class="typing-cursor"></span>
+        </div>
+        
+        <p class="hero-desc">
+          Creating premium digital experiences that blend artistic design with top-tier, robust backend technologies. Focused on building production-grade web systems.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Contact Me</span>
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="assets/resume.pdf" download class="btn btn-secondary">
+            <i class="fa-solid fa-download"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right side profile image card -->
+      <div class="hero-image-wrapper">
+        <div class="hero-image-glow"></div>
+        <div class="hero-image-card">
+          <img src="assets/developer_avatar.jpg" alt="Renuka Vennapureddy profile avatar illustration">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about">
+    <div class="max-width-container">
+      
+      <div class="section-header">
+        <h2 class="section-title gradient-text">About Me</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">
+          I am a highly motivated Computer Science student passionate about software development, frontend technologies, and structural architecture. I enjoy learning new stacks, turning clean designs into working code, and collaborating with cross-functional teams to solve real-world problems.
+        </p>
+      </div>
+
+      <!-- Strengths Grid -->
+      <div class="strengths-grid">
+        <div class="glass-panel strength-card p1">
+          <div class="strength-icon-box">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <h3>Quick Learner</h3>
+          <p>Rapidly grasping new frameworks, paradigms, and system components, applying theoretical concepts to practical implementations.</p>
+        </div>
+
+        <div class="glass-panel strength-card p2">
+          <div class="strength-icon-box">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+          <h3>Problem Solver</h3>
+          <p>Strong algorithmic mindset. Adept at breaking down complex challenges and crafting clean, scalable software architectures.</p>
+        </div>
+
+        <div class="glass-panel strength-card p3">
+          <div class="strength-icon-box">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h3>Team Player</h3>
+          <p>Thrive in collaborative environments, enjoying peer programming, constructive reviews, and shared code ownership.</p>
+        </div>
+
+        <div class="glass-panel strength-card p4">
+          <div class="strength-icon-box">
+            <i class="fa-solid fa-shuffle"></i>
+          </div>
+          <h3>Adaptable</h3>
+          <p>Comfortable toggling between frontend mockups, pure Java structures, and machine learning pipelines as required by tasks.</p>
+        </div>
+
+        <div class="glass-panel strength-card p5">
+          <div class="strength-icon-box">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <h3>Strong Communicator</h3>
+          <p>Proven capability of defining requirements and bridging technical architectures with simplified user logic.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills Area -->
+  <section id="skills">
+    <div class="max-width-container">
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Technical Skills</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">A compilation of my programming languages, frameworks, toolchains, and foundational computational skills.</p>
+      </div>
+      <div class="skills-badges-grid">
+        <!-- Programming Languages -->
+        <div class="glass-panel skill-category-card">
+          <h3 class="skill-category-title"><i class="fa-solid fa-code"></i> Programming Languages</h3>
+          <div class="skill-badges">
+            <div class="skill-badge"><i class="fa-brands fa-java" style="color:#f59e0b;"></i><span>Java</span></div>
+            <div class="skill-badge"><i class="fa-brands fa-python" style="color:#3b82f6;"></i><span>Python</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-copyright" style="color:#2563eb;"></i><span>C++</span></div>
+            <div class="skill-badge"><i class="fa-brands fa-html5" style="color:#ea580c;"></i><span>HTML5</span></div>
+            <div class="skill-badge"><i class="fa-brands fa-css3-alt" style="color:#0284c7;"></i><span>CSS3</span></div>
+            <div class="skill-badge"><i class="fa-brands fa-js" style="color:#eab308;"></i><span>JavaScript</span></div>
+          </div>
+        </div>
+        <!-- Database & Tools -->
+        <div class="glass-panel skill-category-card">
+          <h3 class="skill-category-title"><i class="fa-solid fa-database"></i> Database &amp; Tools</h3>
+          <div class="skill-badges">
+            <div class="skill-badge"><i class="fa-solid fa-database" style="color:#00758f;"></i><span>MySQL</span></div>
+            <div class="skill-badge"><i class="fa-brands fa-git-alt" style="color:#f03c2e;"></i><span>Git</span></div>
+            <div class="skill-badge"><i class="fa-brands fa-github" style="color:#94a3b8;"></i><span>GitHub</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-laptop-code" style="color:#007acc;"></i><span>VS Code</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-terminal" style="color:#10b981;"></i><span>Command Line</span></div>
+          </div>
+        </div>
+        <!-- CS Core Concepts -->
+        <div class="glass-panel skill-category-card">
+          <h3 class="skill-category-title"><i class="fa-solid fa-microchip"></i> CS Core Concepts</h3>
+          <div class="skill-badges">
+            <div class="skill-badge"><i class="fa-solid fa-cubes" style="color:#a78bfa;"></i><span>OOP</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-triangle-exclamation" style="color:#06b6d4;"></i><span>Exception Handling</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-diagram-project" style="color:#3b82f6;"></i><span>Data Structures</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-gears" style="color:#f43f5e;"></i><span>Algorithms</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-brain" style="color:#10b981;"></i><span>Machine Learning</span></div>
+            <div class="skill-badge"><i class="fa-solid fa-globe" style="color:#f59e0b;"></i><span>Web Development</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline Area -->
+  <section id="experience">
+    <div class="max-width-container">
+      
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Professional Experience</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Left aligned timeline container -->
+      <div class="timeline-list">
+        
+        <!-- DRDL Node -->
+        <div class="timeline-node">
+          <span class="timeline-marker">
+            <i class="fa-solid fa-briefcase"></i>
+          </span>
+          <div class="glass-panel timeline-card">
+            
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Junior Web Developer Intern</h3>
+                <p class="timeline-company">Defence Research and Development Laboratory (DRDL)</p>
+              </div>
+              <div class="timeline-duration">
+                <i class="fa-solid fa-calendar-days text-purple-400"></i>
+                <span>June 2024 – August 2024</span>
+              </div>
+            </div>
+
+            <span class="timeline-badge">DRDO WP-25 Web App</span>
+
+            <div class="timeline-details">
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <p>Developed the DRDO WP-25 digital complaint form system, moving from traditional logs to digital workflow tracking.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <p>Built fully functional User and Admin dashboard modules allowing seamless request submissions and administrative status approvals.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <p>Implemented real-time complaint tracking allowing users to view dynamic workflow steps from receipt to mitigation.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <p>Designed and coded a built-in chat-style communication system for users and administrators to message inside individual logs.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <p>Integrated a robust MySQL relational database backend, optimising indexing and schema layout for faster queries.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <p>Reduced manual form logging errors and expedited complaint resolution times during testing.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Cards Panel Area -->
+  <section id="projects">
+    <div class="max-width-container">
+      
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Technical Projects</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">A showcase of software systems and data engineering solutions I have designed and programmed.</p>
+      </div>
+
+      <!-- Filter button selector -->
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="java">Java / OOP</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Card 1: Banking System -->
+        <div class="glass-panel project-card" data-category="java">
+          <div class="project-img-box">
+            <div class="project-img-overlay"></div>
+            <img src="assets/banking_project.png" alt="Mini Banking System client dashboard presentation">
+            <span class="project-badge">Java CLI</span>
+          </div>
+
+          <div class="project-info-body">
+            <h3>Mini Banking System</h3>
+            <p class="project-desc">
+              A fully functional console-based banking application designed to handle operational client transactions securely. Focuses on Object-Oriented principles, memory allocation, and run-time state validation.
+            </p>
+
+            <div class="project-features-list">
+              <div class="proj-feature-header">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Key Features:</span>
+              </div>
+              <div class="proj-feature-bullets">
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Account initiation with unique tracking ID generation.</span>
+                </div>
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Deposit and withdrawal updates with real-time balance queries.</span>
+                </div>
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Robust exception handling protecting against credit overflows or overdrafts.</span>
+                </div>
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Strict input filtering preventing buffer loops or invalid formats.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">Data Validation</span>
+              <span class="tech-tag">Exception Handling</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/renukavennapureddy" target="_blank" class="btn btn-secondary">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+              <a href="#" class="btn btn-primary">
+                <span>Live Demo</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: IntelliMed -->
+        <div class="glass-panel project-card" data-category="ml">
+          <div class="project-img-box">
+            <div class="project-img-overlay"></div>
+            <img src="assets/intellimed_project.png" alt="IntelliMed medical AI dashboard presentation">
+            <span class="project-badge">NLP / Healthcare AI</span>
+          </div>
+
+          <div class="project-info-body">
+            <h3>IntelliMed – AI Drug Recommendation</h3>
+            <p class="project-desc">
+              An AI-powered healthcare application that analyzes medicine reviews using NLP and recommends suitable medicines through sentiment analysis. Built with Django, Python, MySQL, and BERT-based machine learning models.
+            </p>
+
+            <div class="project-features-list">
+              <div class="proj-feature-header">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Key Features:</span>
+              </div>
+              <div class="proj-feature-bullets">
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>AI-based sentiment analysis on medicine reviews.</span>
+                </div>
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Disease-specific medicine recommendation engine.</span>
+                </div>
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Intelligent healthcare chatbot integration.</span>
+                </div>
+                <div class="proj-feature-bullet">
+                  <i class="fa-solid fa-check"></i>
+                  <span>Interactive data visualization dashboard.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">BERT</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">NLP</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/renukavennapureddy" target="_blank" class="btn btn-secondary">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+              <a href="#" class="btn btn-primary">
+                <span>Live Demo</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <div class="max-width-container">
+      
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Education</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Left aligned timeline container -->
+      <div class="timeline-list">
+        
+        <!-- BTech Node -->
+        <div class="timeline-node edu">
+          <span class="timeline-marker">
+            <i class="fa-solid fa-user-graduate"></i>
+          </span>
+          <div class="glass-panel timeline-card">
+            
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Bachelor of Technology (B.Tech)</h3>
+                <p class="timeline-company">TKR College of Engineering and Technology</p>
+              </div>
+              <div class="timeline-duration">
+                <i class="fa-solid fa-calendar-days text-cyan-400"></i>
+                <span>2022 – 2026</span>
+              </div>
+            </div>
+
+            <div class="timeline-badge" style="background: rgba(var(--accent-rgb), 0.1); border-color: rgba(var(--accent-rgb), 0.2); color: var(--accent);">
+              <span>Computer Science and Engineering</span>
+            </div>
+
+            <div class="timeline-details">
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-cyan-400"></i>
+                <p>Core focus areas: Data Structures &amp; Algorithms, Object-Oriented Methodology, Relational Databases, and Machine Learning Systems.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-cyan-400"></i>
+                <p>Active participant in tech coding events, college hackathons, and design challenges.</p>
+              </div>
+              <div class="timeline-detail-item">
+                <i class="fa-solid fa-circle-check text-cyan-400"></i>
+                <p>Enrolled in advanced coursework covering Web Programming patterns and Artificial Intelligence basics.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Certifications Grid Section -->
+  <section id="certifications">
+    <div class="max-width-container">
+      
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Certifications &amp; Courses</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Validated credentials and professional courses verifying my technical competency and engineering readiness.</p>
+      </div>
+
+      <!-- Certificates grid -->
+      <div class="certs-grid">
+        
+        <!-- Cert 1 -->
+        <div class="glass-panel cert-card">
+          <div>
+            <div class="cert-top-row">
+              <div class="cert-award-icon">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <span class="cert-badge">Govt. Research Labs</span>
+            </div>
+            <div class="cert-info">
+              <h3>DLRL Research Internship</h3>
+              <p class="cert-issuer">Defence Research and Development Organisation</p>
+              <p class="cert-date">Issued August 2024</p>
+            </div>
+            <div class="cert-skills">
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> WEB DEV</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> ADMIN SYSTEM</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> MYSQL DATABASE</span>
+            </div>
+          </div>
+          <div class="cert-verify-line">
+            <span>Credential Verified</span>
+            <a href="#" class="cert-verify-link">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="glass-panel cert-card">
+          <div>
+            <div class="cert-top-row">
+              <div class="cert-award-icon">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <span class="cert-badge">Artificial Intelligence</span>
+            </div>
+            <div class="cert-info">
+              <h3>IBM AI Certificate</h3>
+              <p class="cert-issuer">IBM SkillsBuild Program</p>
+              <p class="cert-date">Issued April 2024</p>
+            </div>
+            <div class="cert-skills">
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> AI MODELS</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> PROMPTING</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> MACHINE LEARNING</span>
+            </div>
+          </div>
+          <div class="cert-verify-line">
+            <span>Credential Verified</span>
+            <a href="#" class="cert-verify-link">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="glass-panel cert-card">
+          <div>
+            <div class="cert-top-row">
+              <div class="cert-award-icon">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <span class="cert-badge">Professional Core</span>
+            </div>
+            <div class="cert-info">
+              <h3>IBM SkillsBuild Essentials</h3>
+              <p class="cert-issuer">IBM Career Academy</p>
+              <p class="cert-date">Issued March 2024</p>
+            </div>
+            <div class="cert-skills">
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> COLLABORATION</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> COMMUNICATIONS</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> AGILE CONCEPTS</span>
+            </div>
+          </div>
+          <div class="cert-verify-line">
+            <span>Credential Verified</span>
+            <a href="#" class="cert-verify-link">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <!-- Cert 4 -->
+        <div class="glass-panel cert-card">
+          <div>
+            <div class="cert-top-row">
+              <div class="cert-award-icon">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <span class="cert-badge">Core Java</span>
+            </div>
+            <div class="cert-info">
+              <h3>Java Programming Complete</h3>
+              <p class="cert-issuer">Udemy Academic Course</p>
+              <p class="cert-date">Issued December 2023</p>
+            </div>
+            <div class="cert-skills">
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> OOP CONCEPTS</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> ERROR HANDLING</span>
+              <span class="cert-skills-badge"><i class="fa-solid fa-bookmark"></i> MATH LOGIC</span>
+            </div>
+          </div>
+          <div class="cert-verify-line">
+            <span>Credential Verified</span>
+            <a href="#" class="cert-verify-link">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Form Area -->
+  <section id="contact">
+    <div class="max-width-container">
+      
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Get In Touch</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Let's build something beautiful together. Reach out for internships, collaborations, or questions!</p>
+      </div>
+
+      <!-- Split section layout -->
+      <div class="contact-grid">
+        
+        <!-- Left Side Cards Info -->
+        <div class="contact-info-panel">
+          <div class="contact-details-intro">
+            <h3>Contact Information</h3>
+            <p>
+              Feel free to drop a message, send an email, or make a direct phone call. I typically respond to all channels within 24 hours.
+            </p>
+            
+            <div class="contact-nodes">
+              
+              <a href="tel:+919912542507" class="glass-panel contact-node-link">
+                <span class="contact-node-icon"><i class="fa-solid fa-phone text-purple-400"></i></span>
+                <div>
+                  <span class="contact-node-label">Call Me</span>
+                  <span class="contact-node-val">+91-9912542507</span>
+                </div>
+              </a>
+
+              <a href="mailto:renukavennapureddy5@gmail.com" class="glass-panel contact-node-link">
+                <span class="contact-node-icon"><i class="fa-solid fa-envelope text-blue-400"></i></span>
+                <div>
+                  <span class="contact-node-label">Email Me</span>
+                  <span class="contact-node-val">renukavennapureddy5@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://maps.google.com/?q=Hyderabad" target="_blank" rel="noopener noreferrer" class="glass-panel contact-node-link">
+                <span class="contact-node-icon"><i class="fa-solid fa-map-location-dot text-cyan-400"></i></span>
+                <div>
+                  <span class="contact-node-label">Location</span>
+                  <span class="contact-node-val">Hyderabad, India</span>
+                </div>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Social profile buttons -->
+          <div class="contact-social-footer">
+            <h4>Follow My Code &amp; Academic Progress</h4>
+            <div class="contact-socials">
+              
+              <a href="https://github.com/renukavennapureddy" target="_blank" class="glass-panel social-circle-link" aria-label="GitHub Page">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              
+              <a href="https://linkedin.com/in/renuka-vennapureddy" target="_blank" class="glass-panel social-circle-link" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <!-- LeetCode Custom Inline Premium Vector SVG -->
+              <a href="https://leetcode.com/renukavennapureddy" target="_blank" class="glass-panel social-circle-link" aria-label="LeetCode Profile" style="display: flex; align-items: center; justify-content: center;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="margin-top: 2px;">
+                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.411L7.116 5.826a1.373 1.373 0 0 0-.01 1.937 1.375 1.375 0 0 0 1.937.01l5.426-5.426L22.973 10.8l-5.405 5.426a1.373 1.373 0 0 0 1.937 1.936l5.426-5.405a1.374 1.374 0 0 0-.007-1.942L14.444.417a1.374 1.374 0 0 0-.961-.417zM9.42 6.643a1.375 1.375 0 0 0-1.937 0l-7.06 7.053a1.375 1.375 0 0 0 0 1.942L7.48 22.7a1.374 1.374 0 0 0 1.937.009l7.06-7.06a1.375 1.375 0 0 0 0-1.942L9.42 6.643zm.013 3.011 4.7 4.7a1.375 1.375 0 0 0-1.942 1.942l-4.7-4.7a1.375 1.375 0 0 0 1.942-1.942z"/>
+                </svg>
+              </a>
+
+              <!-- HackerRank Custom Inline Premium Vector SVG -->
+              <a href="https://hackerrank.com/renukavennapureddy5" target="_blank" class="glass-panel social-circle-link" aria-label="HackerRank Profile" style="display: flex; align-items: center; justify-content: center;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 0a12 12 0 0 0-12 12 12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.176 17.5H6.824V6.5h2.15v5.824H15.026V6.5h2.15v11z"/>
+                </svg>
+              </a>
+
+              <!-- CodeChef Custom Inline Premium Vector SVG -->
+              <a href="https://codechef.com/users/renukavennapureddy" target="_blank" class="glass-panel social-circle-link" aria-label="CodeChef Profile" style="display: flex; align-items: center; justify-content: center;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M17.438 12.392c.328-.27.603-.591.802-.958a4.935 4.935 0 0 0 .546-2.28 4.945 4.945 0 0 0-4.945-4.945H10.15c-.244 0-.462.146-.554.37l-2.072 5.097c-.015.038-.023.078-.023.118v8.665c0 .356.289.645.645.645h7.24a4.945 4.945 0 0 0 4.945-4.945 4.908 4.908 0 0 0-.546-2.257c-.198-.363-.473-.685-.802-.956h-.146zM10.15 5.5h3.691a3.655 3.655 0 0 1 3.654 3.654 3.655 3.655 0 0 1-3.654 3.654H10.15V5.5zm4.869 13H8.8V13.808h6.22c2.015 0 3.654 1.639 3.654 3.654s-1.639 3.654-3.654 3.654v-.006z"/>
+                </svg>
+              </a>
+
+              <a href="https://instagram.com/renuka_vennapureddy" target="_blank" class="glass-panel social-circle-link" aria-label="Instagram Profile">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Glass form -->
+        <div class="contact-form-panel">
+          <div class="glass-panel contact-form-card">
+            
+            <form id="contact-form">
+              <div class="form-group-row">
+                <div class="form-item">
+                  <label for="form-name">Your Name</label>
+                  <input type="text" id="form-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-item">
+                  <label for="form-email">Your Email</label>
+                  <input type="email" id="form-email" placeholder="john@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-item">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" placeholder="Internship Opportunity / Project Query" required>
+              </div>
+
+              <div class="form-item">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" placeholder="Write your constructive message details here..." required></textarea>
+              </div>
+
+              <button type="submit" class="form-submit-btn">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane animate-pulse"></i>
+              </button>
+
+              <!-- Hidden alerts log feedback states -->
+              <div class="form-notification success" id="success-notif">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Success! Message submitted successfully. I will respond to you shortly!</span>
+              </div>
+              <div class="form-notification error" id="error-notif">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span>Error! Failed to send email. Check network settings and credentials.</span>
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="max-width-container footer-container">
+      <span class="footer-logo">RV.</span>
+      <p class="copyright">
+        &copy; <span id="current-year"></span> Designed &amp; Developed by <span>Renuka Vennapureddy</span>. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top trigger button -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Dynamic footer date updater -->
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Main scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
